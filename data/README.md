@@ -1,0 +1,9 @@
+# Restoring the data
+
+Obtain `Mavericks.csv` directly from the [Kaggle dataset page](https://www.kaggle.com/datasets/alexhuggler/dallas-mavericks-twitter-data-for-20212022-games). The expected columns are `Tweet Id`, `Text`, and `language`. Treat IDs as strings. The original file used here has 343,007 records. Run `python data_preprocessing.py --raw /path/to/Mavericks.csv` from the repository.
+
+The manifests use SHA-256 hashes of source IDs and of exact text. They preserve split order, source language, relevance, scoring eligibility and frozen topic bits. The script restores matching text into the ignored `local_data/` directory. It only considers English, Spanish, and Portuguese. Exact text is used for model input. NFKC, case folding and URL/handle removal are used for duplicate audits, not model input. Old relevance and split decisions are replayed from the manifests instead of being regenerated. The baseline manifests use legacy six-topic names. The historic Row 323 remains in its frozen language group.
+
+The original tweet text, handles, tweet IDs, raw dump, per-row quoted errors, and text-bearing audit/benchmark exports are not included. The Kaggle listing was reachable but redistribution permission for the underlying posts could not be confirmed. Consult the listing and applicable [X redistribution policy](https://docs.x.com/developer-terms/policy#content-redistribution) before sharing the manifests or additional data. Hashed keys are join keys for licensed copies of the dataset, not a claim of anonymization.
+
+**Release availability.** The seven labeled split manifests are held locally while redistribution permission is unconfirmed. Obtain them separately through an authorized course channel to reproduce the exact split. The frozen heads can score new, lawfully held text without those manifests.

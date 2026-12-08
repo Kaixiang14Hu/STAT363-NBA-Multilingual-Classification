@@ -1,0 +1,12 @@
+{
+  "new_ai_metric_rows": 24,
+  "human_metric_rows": 32,
+  "new_ai_confusion_rows": 144,
+  "human_confusion_rows": 192,
+  "v5_ai_max_probability_difference": 0.0,
+  "historical_max_probability_difference": 1.1894271850776406e-06,
+  "smoke_max_probability_difference": 0.0,
+  "cross_split_cosine_ge_085": 0,
+  "frozen_hashes_verified": true,
+  "single_relative_path_and_multilingual_batch_verified": true
+}

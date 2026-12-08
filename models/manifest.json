@@ -1,0 +1,52 @@
+{
+  "V3-joint": {
+    "file": "V3.pt",
+    "key": "E-joint-weighted-MLP",
+    "sha256": "597c6f11bfadc2cfd62d2a4ed93c9beae4a5667793774b51c7d9cc8b020665f5",
+    "thresholds": [
+      0.25,
+      0.25,
+      0.15,
+      0.6,
+      0.55,
+      0.25
+    ]
+  },
+  "V3-English": {
+    "file": "V3.pt",
+    "key": "C-expanded-weighted-MLP",
+    "sha256": "597c6f11bfadc2cfd62d2a4ed93c9beae4a5667793774b51c7d9cc8b020665f5",
+    "thresholds": [
+      0.25,
+      0.25,
+      0.15,
+      0.45,
+      0.25,
+      0.25
+    ]
+  },
+  "V4": {
+    "file": "V4.pt",
+    "sha256": "3ee3409aa9fbace62f5b6d29317e5d9544a8b345c067f1a128d4aa132be10a0f",
+    "thresholds": [
+      0.35,
+      0.35,
+      0.15,
+      0.35,
+      0.35,
+      0.75
+    ]
+  },
+  "V5": {
+    "file": "V5.pt",
+    "sha256": "52599a2c3aa7dd7684ceccb63eed3441469bd592f77530d8b95cd17958ac58b9",
+    "thresholds": [
+      0.55,
+      0.55,
+      0.45,
+      0.35,
+      0.75,
+      0.55
+    ]
+  }
+}

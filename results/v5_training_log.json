@@ -1,0 +1,546 @@
+{
+  "experiments": {
+    "expanded": {
+      "weights": [
+        3.367347002029419,
+        4.0,
+        4.0,
+        1.5029239654541016,
+        2.6425530910491943,
+        4.0
+      ],
+      "curve": [
+        {
+          "epoch": 1,
+          "train_objective": 0.828201126829486,
+          "val_bce": 0.45615315437316895
+        },
+        {
+          "epoch": 2,
+          "train_objective": 0.6226597071808075,
+          "val_bce": 0.3781733810901642
+        },
+        {
+          "epoch": 3,
+          "train_objective": 0.5096292746401279,
+          "val_bce": 0.35080063343048096
+        },
+        {
+          "epoch": 4,
+          "train_objective": 0.4383053729467303,
+          "val_bce": 0.32604625821113586
+        },
+        {
+          "epoch": 5,
+          "train_objective": 0.37471692445122196,
+          "val_bce": 0.3146030902862549
+        },
+        {
+          "epoch": 6,
+          "train_objective": 0.32460660605787117,
+          "val_bce": 0.3003411591053009
+        },
+        {
+          "epoch": 7,
+          "train_objective": 0.29167820889259055,
+          "val_bce": 0.289107084274292
+        },
+        {
+          "epoch": 8,
+          "train_objective": 0.2571828602073349,
+          "val_bce": 0.2860170900821686
+        },
+        {
+          "epoch": 9,
+          "train_objective": 0.22023339291042257,
+          "val_bce": 0.27706408500671387
+        },
+        {
+          "epoch": 10,
+          "train_objective": 0.20118142720137802,
+          "val_bce": 0.2799520194530487
+        },
+        {
+          "epoch": 11,
+          "train_objective": 0.18272953543150536,
+          "val_bce": 0.2841145992279053
+        },
+        {
+          "epoch": 12,
+          "train_objective": 0.1598974434293319,
+          "val_bce": 0.2772127091884613
+        },
+        {
+          "epoch": 13,
+          "train_objective": 0.1457283649349881,
+          "val_bce": 0.27149826288223267
+        },
+        {
+          "epoch": 14,
+          "train_objective": 0.12475436884109105,
+          "val_bce": 0.28198468685150146
+        },
+        {
+          "epoch": 15,
+          "train_objective": 0.12122250557224327,
+          "val_bce": 0.27773723006248474
+        },
+        {
+          "epoch": 16,
+          "train_objective": 0.1050722501545309,
+          "val_bce": 0.28715431690216064
+        },
+        {
+          "epoch": 17,
+          "train_objective": 0.09442745678335707,
+          "val_bce": 0.282012403011322
+        },
+        {
+          "epoch": 18,
+          "train_objective": 0.08898375517575541,
+          "val_bce": 0.29040566086769104
+        },
+        {
+          "epoch": 19,
+          "train_objective": 0.07813304613962352,
+          "val_bce": 0.29409846663475037
+        }
+      ],
+      "seconds": 0.3277191671077162,
+      "training": {
+        "en": {
+          "rows": 514,
+          "positives": {
+            "V3_Player": 122,
+            "V3_Team": 105,
+            "V3_Transactions": 72,
+            "V3_Game": 198,
+            "V3_Fan_Discussion": 143,
+            "V3_Other": 56
+          }
+        },
+        "es": {
+          "rows": 172,
+          "positives": {
+            "V3_Player": 45,
+            "V3_Team": 12,
+            "V3_Transactions": 32,
+            "V3_Game": 72,
+            "V3_Fan_Discussion": 23,
+            "V3_Other": 43
+          }
+        },
+        "pt": {
+          "rows": 170,
+          "positives": {
+            "V3_Player": 29,
+            "V3_Team": 11,
+            "V3_Transactions": 33,
+            "V3_Game": 72,
+            "V3_Fan_Discussion": 69,
+            "V3_Other": 35
+          }
+        }
+      },
+      "hard_negatives": 100
+    },
+    "reduced_hard_negatives": {
+      "weights": [
+        3.4833333492279053,
+        4.0,
+        4.0,
+        1.5865384340286255,
+        2.7188940048217773,
+        4.0
+      ],
+      "curve": [
+        {
+          "epoch": 1,
+          "train_objective": 0.8529961683049965,
+          "val_bce": 0.4751070439815521
+        },
+        {
+          "epoch": 2,
+          "train_objective": 0.6443566256000798,
+          "val_bce": 0.40747934579849243
+        },
+        {
+          "epoch": 3,
+          "train_objective": 0.531568983230449,
+          "val_bce": 0.36542952060699463
+        },
+        {
+          "epoch": 4,
+          "train_objective": 0.452003714615823,
+          "val_bce": 0.34724751114845276
+        },
+        {
+          "epoch": 5,
+          "train_objective": 0.3906941132105268,
+          "val_bce": 0.34161338210105896
+        },
+        {
+          "epoch": 6,
+          "train_objective": 0.34463328246807373,
+          "val_bce": 0.3206775188446045
+        },
+        {
+          "epoch": 7,
+          "train_objective": 0.30365949516476604,
+          "val_bce": 0.3060302138328552
+        },
+        {
+          "epoch": 8,
+          "train_objective": 0.26875332297002513,
+          "val_bce": 0.30830448865890503
+        },
+        {
+          "epoch": 9,
+          "train_objective": 0.23787512880423403,
+          "val_bce": 0.299761563539505
+        },
+        {
+          "epoch": 10,
+          "train_objective": 0.2088862715988354,
+          "val_bce": 0.29719558358192444
+        },
+        {
+          "epoch": 11,
+          "train_objective": 0.1853584682446578,
+          "val_bce": 0.29637056589126587
+        },
+        {
+          "epoch": 12,
+          "train_objective": 0.17010551491634554,
+          "val_bce": 0.29576045274734497
+        },
+        {
+          "epoch": 13,
+          "train_objective": 0.1466333072314032,
+          "val_bce": 0.296329528093338
+        },
+        {
+          "epoch": 14,
+          "train_objective": 0.1309539231632131,
+          "val_bce": 0.29793670773506165
+        },
+        {
+          "epoch": 15,
+          "train_objective": 0.123323464269901,
+          "val_bce": 0.2963193953037262
+        },
+        {
+          "epoch": 16,
+          "train_objective": 0.10597637000284821,
+          "val_bce": 0.3048687279224396
+        },
+        {
+          "epoch": 17,
+          "train_objective": 0.09954026851530708,
+          "val_bce": 0.30540332198143005
+        },
+        {
+          "epoch": 18,
+          "train_objective": 0.08569157453856283,
+          "val_bce": 0.2905588448047638
+        },
+        {
+          "epoch": 19,
+          "train_objective": 0.08376618050952826,
+          "val_bce": 0.3011554181575775
+        },
+        {
+          "epoch": 20,
+          "train_objective": 0.08127159437873255,
+          "val_bce": 0.30475714802742004
+        },
+        {
+          "epoch": 21,
+          "train_objective": 0.07670439370761278,
+          "val_bce": 0.30728840827941895
+        },
+        {
+          "epoch": 22,
+          "train_objective": 0.06357395162406612,
+          "val_bce": 0.317001610994339
+        },
+        {
+          "epoch": 23,
+          "train_objective": 0.058708252470658764,
+          "val_bce": 0.3137875199317932
+        },
+        {
+          "epoch": 24,
+          "train_objective": 0.05759419047514893,
+          "val_bce": 0.3206601142883301
+        }
+      ],
+      "seconds": 0.3983539592009038,
+      "training": {
+        "en": {
+          "rows": 497,
+          "positives": {
+            "V3_Player": 119,
+            "V3_Team": 102,
+            "V3_Transactions": 72,
+            "V3_Game": 185,
+            "V3_Fan_Discussion": 141,
+            "V3_Other": 56
+          }
+        },
+        "es": {
+          "rows": 156,
+          "positives": {
+            "V3_Player": 36,
+            "V3_Team": 12,
+            "V3_Transactions": 32,
+            "V3_Game": 62,
+            "V3_Fan_Discussion": 22,
+            "V3_Other": 43
+          }
+        },
+        "pt": {
+          "rows": 154,
+          "positives": {
+            "V3_Player": 25,
+            "V3_Team": 11,
+            "V3_Transactions": 33,
+            "V3_Game": 65,
+            "V3_Fan_Discussion": 54,
+            "V3_Other": 35
+          }
+        }
+      },
+      "hard_negatives": 51
+    },
+    "reduced_rare_weights": {
+      "weights": [
+        3.367347002029419,
+        4.0,
+        2.0,
+        1.5029239654541016,
+        2.6425530910491943,
+        3.0
+      ],
+      "curve": [
+        {
+          "epoch": 1,
+          "train_objective": 0.7817198377903377,
+          "val_bce": 0.44227004051208496
+        },
+        {
+          "epoch": 2,
+          "train_objective": 0.5885280548969162,
+          "val_bce": 0.3755866587162018
+        },
+        {
+          "epoch": 3,
+          "train_objective": 0.4840509445867806,
+          "val_bce": 0.34851741790771484
+        },
+        {
+          "epoch": 4,
+          "train_objective": 0.41832963105674104,
+          "val_bce": 0.32606878876686096
+        },
+        {
+          "epoch": 5,
+          "train_objective": 0.3590819364953264,
+          "val_bce": 0.3160291910171509
+        },
+        {
+          "epoch": 6,
+          "train_objective": 0.3110275859030608,
+          "val_bce": 0.29954349994659424
+        },
+        {
+          "epoch": 7,
+          "train_objective": 0.2795463207169114,
+          "val_bce": 0.2937283217906952
+        },
+        {
+          "epoch": 8,
+          "train_objective": 0.245406764690007,
+          "val_bce": 0.2851772904396057
+        },
+        {
+          "epoch": 9,
+          "train_objective": 0.21062763285971134,
+          "val_bce": 0.2814205586910248
+        },
+        {
+          "epoch": 10,
+          "train_objective": 0.1912912056546345,
+          "val_bce": 0.27946799993515015
+        },
+        {
+          "epoch": 11,
+          "train_objective": 0.17285374642532564,
+          "val_bce": 0.29143601655960083
+        },
+        {
+          "epoch": 12,
+          "train_objective": 0.15329073090976644,
+          "val_bce": 0.2789374589920044
+        },
+        {
+          "epoch": 13,
+          "train_objective": 0.13685743162565142,
+          "val_bce": 0.27580541372299194
+        },
+        {
+          "epoch": 14,
+          "train_objective": 0.11911759365384823,
+          "val_bce": 0.2847438156604767
+        },
+        {
+          "epoch": 15,
+          "train_objective": 0.11480283500435197,
+          "val_bce": 0.28193557262420654
+        },
+        {
+          "epoch": 16,
+          "train_objective": 0.09725080904002502,
+          "val_bce": 0.2912299335002899
+        },
+        {
+          "epoch": 17,
+          "train_objective": 0.086012411479638,
+          "val_bce": 0.28456753492355347
+        },
+        {
+          "epoch": 18,
+          "train_objective": 0.0832837715605709,
+          "val_bce": 0.29715606570243835
+        },
+        {
+          "epoch": 19,
+          "train_objective": 0.0730891930304955,
+          "val_bce": 0.29761284589767456
+        }
+      ],
+      "seconds": 0.3297780000139028,
+      "training": {
+        "en": {
+          "rows": 514,
+          "positives": {
+            "V3_Player": 122,
+            "V3_Team": 105,
+            "V3_Transactions": 72,
+            "V3_Game": 198,
+            "V3_Fan_Discussion": 143,
+            "V3_Other": 56
+          }
+        },
+        "es": {
+          "rows": 172,
+          "positives": {
+            "V3_Player": 45,
+            "V3_Team": 12,
+            "V3_Transactions": 32,
+            "V3_Game": 72,
+            "V3_Fan_Discussion": 23,
+            "V3_Other": 43
+          }
+        },
+        "pt": {
+          "rows": 170,
+          "positives": {
+            "V3_Player": 29,
+            "V3_Team": 11,
+            "V3_Transactions": 33,
+            "V3_Game": 72,
+            "V3_Fan_Discussion": 69,
+            "V3_Other": 35
+          }
+        }
+      },
+      "hard_negatives": 100
+    }
+  },
+  "added_train": {
+    "en": {
+      "rows": 116,
+      "positives": {
+        "V3_Player": 6,
+        "V3_Team": 4,
+        "V3_Transactions": 20,
+        "V3_Game": 49,
+        "V3_Fan_Discussion": 13,
+        "V3_Other": 38
+      }
+    },
+    "es": {
+      "rows": 114,
+      "positives": {
+        "V3_Player": 29,
+        "V3_Team": 1,
+        "V3_Transactions": 21,
+        "V3_Game": 41,
+        "V3_Fan_Discussion": 6,
+        "V3_Other": 37
+      }
+    },
+    "pt": {
+      "rows": 100,
+      "positives": {
+        "V3_Player": 16,
+        "V3_Team": 0,
+        "V3_Transactions": 20,
+        "V3_Game": 38,
+        "V3_Fan_Discussion": 36,
+        "V3_Other": 25
+      }
+    }
+  },
+  "validation": {
+    "en": {
+      "rows": 20,
+      "positives": {
+        "V3_Player": 2,
+        "V3_Team": 0,
+        "V3_Transactions": 8,
+        "V3_Game": 5,
+        "V3_Fan_Discussion": 1,
+        "V3_Other": 5
+      }
+    },
+    "es": {
+      "rows": 37,
+      "positives": {
+        "V3_Player": 11,
+        "V3_Team": 1,
+        "V3_Transactions": 4,
+        "V3_Game": 16,
+        "V3_Fan_Discussion": 1,
+        "V3_Other": 10
+      }
+    },
+    "pt": {
+      "rows": 46,
+      "positives": {
+        "V3_Player": 9,
+        "V3_Team": 0,
+        "V3_Transactions": 12,
+        "V3_Game": 14,
+        "V3_Fan_Discussion": 19,
+        "V3_Other": 5
+      }
+    }
+  },
+  "added_cohorts": {
+    "Other-positive": 100,
+    "Hard_negative": 100,
+    "Other_topics_balance": 70,
+    "Transactions-positive": 60
+  },
+  "available_training_candidates": 889,
+  "other_subtypes": {
+    "other_commemoration": 47,
+    "other_discipline": 25,
+    "other_game_sim": 16,
+    "other_identity": 6,
+    "other_community": 5
+  },
+  "annotation_status": "Template weak supervision plus targeted assistant contextual checks; no human verification"
+}

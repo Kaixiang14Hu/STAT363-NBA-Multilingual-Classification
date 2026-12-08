@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.env*
+outputs/
+local_data/
+.cache/
+.ipynb_checkpoints/
+data/*
+!data/README.md
+!data/*_manifest.csv
+Mavericks.csv
+*.safetensors

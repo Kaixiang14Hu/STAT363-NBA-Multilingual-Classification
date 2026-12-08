@@ -1,0 +1,97 @@
+model,split,language,label,precision,recall,f1,support,tn,fp,fn,tp,recall_estimable,false_positive_rate,false_negative_rate
+English-only,natural_test,en,Player,0.2222222222222222,0.6666666666666666,0.3333333333333333,3,3,7,1,2,True,0.7,0.3333333333333333
+English-only,natural_test,en,Team,0.25,1.0,0.4,1,9,3,0,1,True,0.25,0.0
+English-only,natural_test,en,Transactions,0.2,1.0,0.3333333333333333,1,8,4,0,1,True,0.3333333333333333,0.0
+English-only,natural_test,en,Game,0.5714285714285714,1.0,0.7272727272727273,4,6,3,0,4,True,0.3333333333333333,0.0
+English-only,natural_test,en,Fan_Discussion,0.8,0.8,0.8,5,7,1,1,4,True,0.125,0.2
+English-only,natural_test,en,Other,0.0,0.0,0.0,3,9,1,3,0,True,0.1,1.0
+English-only,natural_test,es,Player,0.75,1.0,0.8571428571428571,6,5,2,0,6,True,0.2857142857142857,0.0
+English-only,natural_test,es,Team,0.3333333333333333,1.0,0.5,1,10,2,0,1,True,0.16666666666666666,0.0
+English-only,natural_test,es,Transactions,0.0,,0.0,0,10,3,0,0,False,0.23076923076923078,
+English-only,natural_test,es,Game,0.875,0.875,0.875,8,4,1,1,7,True,0.2,0.125
+English-only,natural_test,es,Fan_Discussion,0.5,1.0,0.6666666666666666,4,5,4,0,4,True,0.4444444444444444,0.0
+English-only,natural_test,es,Other,,0.0,0.0,1,12,0,1,0,True,0.0,1.0
+English-only,natural_test,pt,Player,0.3333333333333333,0.6666666666666666,0.4444444444444444,3,9,4,1,2,True,0.3076923076923077,0.3333333333333333
+English-only,natural_test,pt,Team,0.3333333333333333,0.6,0.42857142857142855,5,5,6,2,3,True,0.5454545454545454,0.4
+English-only,natural_test,pt,Transactions,0.18181818181818182,1.0,0.3076923076923077,2,5,9,0,2,True,0.6428571428571429,0.0
+English-only,natural_test,pt,Game,1.0,0.6666666666666666,0.8,9,7,0,3,6,True,0.0,0.3333333333333333
+English-only,natural_test,pt,Fan_Discussion,0.5,1.0,0.6666666666666666,6,4,6,0,6,True,0.6,0.0
+English-only,natural_test,pt,Other,,,0.0,0,16,0,0,0,False,0.0,
+English-only,natural_test,pooled,Player,0.43478260869565216,0.8333333333333334,0.5714285714285714,12,17,13,2,10,True,0.43333333333333335,0.16666666666666666
+English-only,natural_test,pooled,Team,0.3125,0.7142857142857143,0.43478260869565216,7,24,11,2,5,True,0.3142857142857143,0.2857142857142857
+English-only,natural_test,pooled,Transactions,0.15789473684210525,1.0,0.2727272727272727,3,23,16,0,3,True,0.41025641025641024,0.0
+English-only,natural_test,pooled,Game,0.8095238095238095,0.8095238095238095,0.8095238095238095,21,17,4,4,17,True,0.19047619047619047,0.19047619047619047
+English-only,natural_test,pooled,Fan_Discussion,0.56,0.9333333333333333,0.7,15,16,11,1,14,True,0.4074074074074074,0.06666666666666667
+English-only,natural_test,pooled,Other,0.0,0.0,0.0,4,37,1,4,0,True,0.02631578947368421,1.0
+English-only,challenge_test,en,Player,0.3333333333333333,1.0,0.5,1,5,2,0,1,True,0.2857142857142857,0.0
+English-only,challenge_test,en,Team,0.0,,0.0,0,7,1,0,0,False,0.125,
+English-only,challenge_test,en,Transactions,1.0,0.7142857142857143,0.8333333333333334,7,1,0,2,5,True,0.0,0.2857142857142857
+English-only,challenge_test,en,Game,,0.0,0.0,1,7,0,1,0,True,0.0,1.0
+English-only,challenge_test,en,Fan_Discussion,0.6,0.75,0.6666666666666666,4,2,2,1,3,True,0.5,0.25
+English-only,challenge_test,en,Other,0.0,,0.0,0,7,1,0,0,False,0.125,
+English-only,challenge_test,es,Player,0.3333333333333333,0.5,0.4,2,4,2,1,1,True,0.3333333333333333,0.5
+English-only,challenge_test,es,Team,0.2,1.0,0.3333333333333333,1,3,4,0,1,True,0.5714285714285714,0.0
+English-only,challenge_test,es,Transactions,0.8,0.6666666666666666,0.7272727272727273,6,1,1,2,4,True,0.5,0.3333333333333333
+English-only,challenge_test,es,Game,0.25,1.0,0.4,1,4,3,0,1,True,0.42857142857142855,0.0
+English-only,challenge_test,es,Fan_Discussion,0.0,,0.0,0,2,6,0,0,False,0.75,
+English-only,challenge_test,es,Other,0.0,0.0,0.0,2,5,1,2,0,True,0.16666666666666666,1.0
+English-only,challenge_test,pt,Player,0.0,0.0,0.0,2,5,1,2,0,True,0.16666666666666666,1.0
+English-only,challenge_test,pt,Team,1.0,0.5,0.6666666666666666,2,6,0,1,1,True,0.0,0.5
+English-only,challenge_test,pt,Transactions,0.0,0.0,0.0,1,6,1,1,0,True,0.14285714285714285,1.0
+English-only,challenge_test,pt,Game,1.0,0.8571428571428571,0.9230769230769231,7,1,0,1,6,True,0.0,0.14285714285714285
+English-only,challenge_test,pt,Fan_Discussion,0.375,1.0,0.5454545454545454,3,0,5,0,3,True,1.0,0.0
+English-only,challenge_test,pt,Other,,0.0,0.0,2,6,0,2,0,True,0.0,1.0
+English-only,challenge_test,pooled,Player,0.2857142857142857,0.4,0.3333333333333333,5,14,5,3,2,True,0.2631578947368421,0.6
+English-only,challenge_test,pooled,Team,0.2857142857142857,0.6666666666666666,0.4,3,16,5,1,2,True,0.23809523809523808,0.3333333333333333
+English-only,challenge_test,pooled,Transactions,0.8181818181818182,0.6428571428571429,0.72,14,8,2,5,9,True,0.2,0.35714285714285715
+English-only,challenge_test,pooled,Game,0.7,0.7777777777777778,0.7368421052631579,9,12,3,2,7,True,0.2,0.2222222222222222
+English-only,challenge_test,pooled,Fan_Discussion,0.3157894736842105,0.8571428571428571,0.46153846153846156,7,4,13,1,6,True,0.7647058823529411,0.14285714285714285
+English-only,challenge_test,pooled,Other,0.0,0.0,0.0,4,18,2,4,0,True,0.1,1.0
+Multilingual joint,natural_test,en,Player,0.2,0.6666666666666666,0.3076923076923077,3,2,8,1,2,True,0.8,0.3333333333333333
+Multilingual joint,natural_test,en,Team,0.5,1.0,0.6666666666666666,1,11,1,0,1,True,0.08333333333333333,0.0
+Multilingual joint,natural_test,en,Transactions,0.0,0.0,0.0,1,9,3,1,0,True,0.25,1.0
+Multilingual joint,natural_test,en,Game,0.5,0.5,0.5,4,7,2,2,2,True,0.2222222222222222,0.5
+Multilingual joint,natural_test,en,Fan_Discussion,0.75,0.6,0.6666666666666666,5,7,1,2,3,True,0.125,0.4
+Multilingual joint,natural_test,en,Other,0.0,0.0,0.0,3,9,1,3,0,True,0.1,1.0
+Multilingual joint,natural_test,es,Player,0.75,1.0,0.8571428571428571,6,5,2,0,6,True,0.2857142857142857,0.0
+Multilingual joint,natural_test,es,Team,0.25,1.0,0.4,1,9,3,0,1,True,0.25,0.0
+Multilingual joint,natural_test,es,Transactions,0.0,,0.0,0,11,2,0,0,False,0.15384615384615385,
+Multilingual joint,natural_test,es,Game,0.8888888888888888,1.0,0.9411764705882353,8,4,1,0,8,True,0.2,0.0
+Multilingual joint,natural_test,es,Fan_Discussion,0.75,0.75,0.75,4,8,1,1,3,True,0.1111111111111111,0.25
+Multilingual joint,natural_test,es,Other,,0.0,0.0,1,12,0,1,0,True,0.0,1.0
+Multilingual joint,natural_test,pt,Player,0.4,0.6666666666666666,0.5,3,10,3,1,2,True,0.23076923076923078,0.3333333333333333
+Multilingual joint,natural_test,pt,Team,0.5714285714285714,0.8,0.6666666666666666,5,8,3,1,4,True,0.2727272727272727,0.2
+Multilingual joint,natural_test,pt,Transactions,0.2222222222222222,1.0,0.36363636363636365,2,7,7,0,2,True,0.5,0.0
+Multilingual joint,natural_test,pt,Game,0.8571428571428571,0.6666666666666666,0.75,9,6,1,3,6,True,0.14285714285714285,0.3333333333333333
+Multilingual joint,natural_test,pt,Fan_Discussion,0.75,1.0,0.8571428571428571,6,8,2,0,6,True,0.2,0.0
+Multilingual joint,natural_test,pt,Other,,,0.0,0,16,0,0,0,False,0.0,
+Multilingual joint,natural_test,pooled,Player,0.43478260869565216,0.8333333333333334,0.5714285714285714,12,17,13,2,10,True,0.43333333333333335,0.16666666666666666
+Multilingual joint,natural_test,pooled,Team,0.46153846153846156,0.8571428571428571,0.6,7,28,7,1,6,True,0.2,0.14285714285714285
+Multilingual joint,natural_test,pooled,Transactions,0.14285714285714285,0.6666666666666666,0.23529411764705882,3,27,12,1,2,True,0.3076923076923077,0.3333333333333333
+Multilingual joint,natural_test,pooled,Game,0.8,0.7619047619047619,0.7804878048780488,21,17,4,5,16,True,0.19047619047619047,0.23809523809523808
+Multilingual joint,natural_test,pooled,Fan_Discussion,0.75,0.8,0.7741935483870968,15,23,4,3,12,True,0.14814814814814814,0.2
+Multilingual joint,natural_test,pooled,Other,0.0,0.0,0.0,4,37,1,4,0,True,0.02631578947368421,1.0
+Multilingual joint,challenge_test,en,Player,0.25,1.0,0.4,1,4,3,0,1,True,0.42857142857142855,0.0
+Multilingual joint,challenge_test,en,Team,0.0,,0.0,0,7,1,0,0,False,0.125,
+Multilingual joint,challenge_test,en,Transactions,1.0,0.5714285714285714,0.7272727272727273,7,1,0,3,4,True,0.0,0.42857142857142855
+Multilingual joint,challenge_test,en,Game,,0.0,0.0,1,7,0,1,0,True,0.0,1.0
+Multilingual joint,challenge_test,en,Fan_Discussion,1.0,0.5,0.6666666666666666,4,4,0,2,2,True,0.0,0.5
+Multilingual joint,challenge_test,en,Other,0.0,,0.0,0,7,1,0,0,False,0.125,
+Multilingual joint,challenge_test,es,Player,0.25,0.5,0.3333333333333333,2,3,3,1,1,True,0.5,0.5
+Multilingual joint,challenge_test,es,Team,0.14285714285714285,1.0,0.25,1,1,6,0,1,True,0.8571428571428571,0.0
+Multilingual joint,challenge_test,es,Transactions,0.8,0.6666666666666666,0.7272727272727273,6,1,1,2,4,True,0.5,0.3333333333333333
+Multilingual joint,challenge_test,es,Game,0.25,1.0,0.4,1,4,3,0,1,True,0.42857142857142855,0.0
+Multilingual joint,challenge_test,es,Fan_Discussion,0.0,,0.0,0,7,1,0,0,False,0.125,
+Multilingual joint,challenge_test,es,Other,,0.0,0.0,2,6,0,2,0,True,0.0,1.0
+Multilingual joint,challenge_test,pt,Player,0.0,0.0,0.0,2,5,1,2,0,True,0.16666666666666666,1.0
+Multilingual joint,challenge_test,pt,Team,1.0,0.5,0.6666666666666666,2,6,0,1,1,True,0.0,0.5
+Multilingual joint,challenge_test,pt,Transactions,0.0,0.0,0.0,1,6,1,1,0,True,0.14285714285714285,1.0
+Multilingual joint,challenge_test,pt,Game,1.0,0.7142857142857143,0.8333333333333334,7,1,0,2,5,True,0.0,0.2857142857142857
+Multilingual joint,challenge_test,pt,Fan_Discussion,0.5,1.0,0.6666666666666666,3,2,3,0,3,True,0.6,0.0
+Multilingual joint,challenge_test,pt,Other,,0.0,0.0,2,6,0,2,0,True,0.0,1.0
+Multilingual joint,challenge_test,pooled,Player,0.2222222222222222,0.4,0.2857142857142857,5,12,7,3,2,True,0.3684210526315789,0.6
+Multilingual joint,challenge_test,pooled,Team,0.2222222222222222,0.6666666666666666,0.3333333333333333,3,14,7,1,2,True,0.3333333333333333,0.3333333333333333
+Multilingual joint,challenge_test,pooled,Transactions,0.8,0.5714285714285714,0.6666666666666666,14,8,2,6,8,True,0.2,0.42857142857142855
+Multilingual joint,challenge_test,pooled,Game,0.6666666666666666,0.6666666666666666,0.6666666666666666,9,12,3,3,6,True,0.2,0.3333333333333333
+Multilingual joint,challenge_test,pooled,Fan_Discussion,0.5555555555555556,0.7142857142857143,0.625,7,13,4,2,5,True,0.23529411764705882,0.2857142857142857
+Multilingual joint,challenge_test,pooled,Other,0.0,0.0,0.0,4,19,1,4,0,True,0.05,1.0
