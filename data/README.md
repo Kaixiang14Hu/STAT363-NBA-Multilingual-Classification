@@ -8,4 +8,4 @@
 6. `predict.py` uses the saved model to predict labels for new comments.
 7. `requirements.txt` lists the Python packages used by the project.
 
-V5 is the final model. `experiments/` contains the V1–V5 scripts. Saved models, scores, and report figures are in `models/`, `results/`, and `figures/`. See `data/README.md` for data access. AI tools assisted with coding and annotation.
+V5 is the final model. `experiments/` contains the V1–V5 scripts. Saved models, scores, and report figures are in `models/`, `results/`, and `figures/`. See `data/README.md` for data access.
